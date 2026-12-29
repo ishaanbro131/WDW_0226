@@ -1,0 +1,202 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #e3e6e6;
+  color: #0f1111;
+}
+
+/* Top Header / Navbar */
+.navbar {
+  background-color: #131921;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #febd69;
+}
+
+/* Search Bar */
+.search-box {
+  display: flex;
+  flex: 1;
+  max-width: 550px;
+  min-width: 200px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  font-size: 14px;
+}
+
+.search-box a {
+  background-color: #febd69;
+  color: #111;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 0 4px 4px 0;
+  font-size: 14px;
+}
+
+/* Right Nav Links */
+.nav-links {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.nav-links a:hover,
+.sub-nav a:hover {
+  color: #febd69;
+}
+
+/* Second Navigation Bar */
+.sub-nav {
+  background-color: #232f3e;
+  padding: 10px 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.sub-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* Hero Banner */
+.hero {
+  background: linear-gradient(to right, #232f3e, #37475a);
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.hero h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 15px;
+  margin-bottom: 18px;
+  color: #e3e6e6;
+}
+
+.shop-btn {
+  background-color: #febd69;
+  color: #111;
+  padding: 10px 24px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.shop-btn:hover {
+  background-color: #f3a847;
+}
+
+/* Product Cards Section */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 25px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: white;
+  width: 240px;
+  padding: 18px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.card .icon-box {
+  background-color: #ffffff;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border-radius: 4px;
+  margin: 12px 0;
+}
+
+.card .icon-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.card h3 {
+  font-size: 18px;
+}
+
+.card p {
+  color: #555;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.card a {
+  color: #007185;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  background-color: #131921;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 25px;
+  font-size: 13px;
+}
+
+.footer a {
+  color: #febd69;
+  text-decoration: none;
+  margin-left: 8px;
+}
