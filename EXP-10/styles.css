@@ -1,93 +1,115 @@
+
 body {
-  margin: 0;
-  font-family: "Times New Roman", serif;
+    margin: 0;
+    font-family: "Times New Roman", serif;
 }
 
-/* Base styles are for mobile (mobile-first) */
-/* Navbar: logo | links | actions */
+/* Mobile-first responsive navbar */
+
 .navbar {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #222222;
-  padding: 0 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222222;
+    padding: 0 1.5rem;
 }
+
+/* Logo */
 
 .logo {
-  color: #ffffff;
-  font-size: 1.3rem;
-  font-weight: bold;
-  padding: 0.8rem 0;
+    color: #ffffff;
+    font-size: 1.3rem;
+    font-weight: bold;
+    padding: 0.8rem 0;
 }
+
+/* Hide checkbox */
 
 #menu-toggle {
-  display: none;
+    display: none;
 }
+
+/* Hamburger icon */
 
 .hamburger {
-  display: block;
-  color: #ffffff;
-  font-size: 2rem;
-  cursor: pointer;
+    display: block;
+    color: #ffffff;
+    font-size: 2rem;
+    cursor: pointer;
 }
 
-/* menu hidden until checkbox is checked */
+/* Navigation links - hidden on mobile */
+
 .links {
-  display: none;
-  flex-direction: column;
-  order: 4;
-  width: calc(100% + 3rem);
-  list-style: none;
-  margin: 0 -1.5rem;
-  padding: 0.5rem 1.5rem;
-  text-align: center;
-  background-color: #333333;
+    display: none;
+    flex-direction: column;
+    order: 4;
+    width: calc(100% + 3rem);
+    list-style: none;
+    margin: 0 -1.5rem;
+    padding: 0.5rem 1.5rem;
+    text-align: center;
+    background-color: #333333;
 }
+
+/* Show menu when checkbox is checked */
 
 #menu-toggle:checked ~ .links {
-  display: flex;
+    display: flex;
 }
+
+/* Navigation link styling */
 
 .links a {
-  display: inline-block;
-  color: #ffffff;
-  text-decoration: none;
-  padding: 0.8rem 0.9rem;
-  font-size: 0.9rem;
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.8rem 0.9rem;
+    font-size: 0.9rem;
 }
 
+/* Cart and Login */
+
 .actions a {
-  color: #ffffff;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 0.9rem;
-  margin-left: 1rem;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-left: 1rem;
 }
+
+/* Hover effect */
 
 .links a:hover,
 .actions a:hover {
-  color: #ffc107;
+    color: #ffc107;
 }
 
-/* Tablet and desktop */
+/* Tablet and Desktop */
+
 @media (min-width: 769px) {
-  .navbar {
-    flex-wrap: nowrap;
-  }
 
-  .hamburger {
-    display: none;
-  }
+    .navbar {
+        flex-wrap: nowrap;
+    }
 
-  .links,
-  #menu-toggle:checked ~ .links {
-    display: flex;
-    flex-direction: row;
-    order: 0;
-    width: auto;
-    margin: 0;
-    padding: 0;
-    background-color: transparent;
-  }
+    /* Hide hamburger */
+
+    .hamburger {
+        display: none;
+    }
+
+    /* Display navigation horizontally */
+
+    .links {
+        display: flex;
+        flex-direction: row;
+        order: 0;
+        width: auto;
+        margin: 0;
+        padding: 0;
+        background-color: transparent;
+    }
+
 }
